@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Serie Cartoon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #141414;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #e50914;
+    }
+
+    .hero {
+      padding: 40px 20px;
+    }
+
+    .episodes {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .episode {
+      background: #222;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .episode:hover {
+      transform: scale(1.05);
+    }
+
+    .episode img {
+      width: 100%;
+      display: block;
+    }
+
+    .episode-title {
+      padding: 10px;
+      font-size: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>MI SERIE</header>
+
+<section class="hero">
+  <h1>Mi serie cartoon ligera</h1>
+  <p>Episodios cortos, divertidos y con estilo.</p>
+</section>
+
+<section class="episodes">
+  <div class="episode">
+    <img src="https://via.placeholder.com/400x225.png?text=Episodio+1">
+    <div class="episode-title">Episodio 1</div>
+  </div>
+
+  <div class="episode">
+    <img src="https://via.placeholder.com/400x225.png?text=Episodio+2">
+    <div class="episode-title">Episodio 2</div>
+  </div>
+</section>
+
+</body>
+</html>
